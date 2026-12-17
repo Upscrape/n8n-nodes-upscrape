@@ -1,0 +1,19 @@
+{
+  "name": "n8n-nodes-upscrape",
+  "version": "0.1.0",
+  "description": "Official n8n community node for Upscrape — real-time data APIs for 50+ commerce, grocery, food delivery, social, and maps platforms.",
+  "keywords": ["n8n-community-node-package", "n8n", "upscrape", "web-scraping", "ecommerce-api", "swiggy", "zomato", "tesco", "ocado", "flipkart"],
+  "license": "MIT",
+  "homepage": "https://upscrape.com",
+  "author": { "name": "Upscrape", "email": "founders@upscrape.com", "url": "https://upscrape.com" },
+  "repository": { "type": "git", "url": "git+https://github.com/Upscrape/n8n-nodes-upscrape.git" },
+  "main": "index.js",
+  "scripts": { "build": "tsc", "dev": "tsc --watch" },
+  "files": ["dist"],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": ["dist/credentials/UpscrapeApi.credentials.js"],
+    "nodes": ["dist/nodes/Upscrape/Upscrape.node.js"]
+  },
+  "devDependencies": { "n8n-workflow": "*", "typescript": "^5.5.0" }
+}
